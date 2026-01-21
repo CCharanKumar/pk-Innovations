@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>PK Innovations</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Inter', sans-serif;
+}
+
+body{
+background:#021b2d;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:#042f4b;
+position:fixed;
+width:100%;
+top:0;
+
+}
+
+.logo{
+font-size:26px;
+font-weight:700;
+color:#00ffd5;
+}
+
+.nav-links a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.btn-career{
+border:2px solid #00ffd5;
+padding:8px 18px;
+border-radius:30px;
+color:#00ffd5;
+text-decoration:none;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+padding:100px 60px 40px;
+background:
+linear-gradient(to right, rgba(0,20,40,0.9), rgba(0,20,40,0.6)),
+url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d") no-repeat center/cover;
+}
+
+/* LEFT CONTENT */
+
+.hero-content{
+width:50%;
+}
+
+.hero-content h1{
+font-size:60px;
+font-weight:700;
+margin-bottom:15px;
+}
+
+.hero-content h2{
+font-size:28px;
+color:#00ffd5;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:17px;
+line-height:1.6;
+color:#d5f7ff;
+max-width:500px;
+}
+
+.hero-btn{
+margin-top:25px;
+padding:14px 28px;
+background:#00ffd5;
+border:none;
+border-radius:30px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+
+/* RIGHT GLOW EFFECT */
+
+.hero-glow{
+width:50%;
+display:flex;
+justify-content:center;
+}
+
+.glow-box{
+width:420px;
+height:280px;
+border-radius:180px;
+border:6px solid #00ffd5;
+box-shadow:
+0 0 30px #00ffd5,
+0 0 80px #00ffd5;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-content,.hero-glow{
+width:100%;
+}
+
+.hero-content h1{
+font-size:40px;
+}
+
+.glow-box{
+width:300px;
+height:200px;
+margin-top:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+<div class="logo">PK Innovations</div>
+
+<div class="nav-links">
+<a href="home.html">Home</a>
+<a href="#">Internships</a>
+<a href="#">Services</a>
+<a href="#">Courses</a>
+
+<a href="about.html" class="btn-career">Careers</a>
+</div>
+</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>We’re PK Innovations.</h1>
+<h2>The Smart Technology Partner</h2>
+
+<p>
+We help students, startups and businesses to transform digital skills,
+build innovative solutions and achieve real-world success through
+advanced training and IT services.
+</p>
+<a href="about.html">
+<button class="hero-btn">About Us</button>
+</a>
+
+
+</div>
+
+</section>
+
+</body>
+</html>
